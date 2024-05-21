@@ -20,7 +20,7 @@ git add .
 git commit -m "first data"
 ```
 
-## (원격)스토리지 설정
+## (원격) 스토리지 설정
 ```shell
 mkdir -p /tmp/dvcstore
 dvc remote add -d myremote /tmp/dvcstore
